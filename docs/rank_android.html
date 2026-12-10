@@ -5,43 +5,13 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <style>body{background:#0f172a;color:#e2e8f0}.card{background:#1e293b;border-radius:12px;padding:16px}.legend-item{cursor:pointer;padding:4px 8px;border-radius:6px;display:flex;align-items:center;gap:6px}.legend-item:hover{background:#334155}.dot{width:10px;height:10px;border-radius:50%;display:inline-block}</style>
 </head><body class="p-4">
-<h1 class="text-2xl font-bold mb-2">🌙 每日統計排名 - 暗模式 - 2026-12-09 最新30日 - 榜首 👑 趨勢</h1>
-<p class="text-sm text-slate-400 mb-4">Y 0-30 (0=榜首 👑 在最頂, 反轉) | X 日期 | 一詞一線一色 | 右側單點顯示 | 更新 2026-12-09</p>
+<h1 class="text-2xl font-bold mb-2">🌙 每日統計排名 - 暗模式 - 2026-12-10 最新30日 - 榜首 👑 趨勢</h1>
+<p class="text-sm text-slate-400 mb-4">Y 0-30 (0=榜首 👑 在最頂, 反轉) | X 日期 | 一詞一線一色 | 右側單點顯示 | 更新 2026-12-10</p>
 <div class="grid grid-cols-1 gap-6">
 <div class="card"><div class="flex justify-between items-center mb-2"><h2 class="font-bold text-lg">HK 香港區趨勢圖 - Y 0-20 - 19 關鍵字</h2><div><button onclick="toggleAll('hk', true)" class="px-2 py-1 bg-slate-700 rounded text-xs">顯示全部</button> <button onclick="toggleAll('hk', false)" class="px-2 py-1 bg-slate-700 rounded text-xs">隱藏全部</button></div></div><div class="flex flex-col md:flex-row gap-4"><div class="flex-1"><canvas id="hkChart" height="400"></canvas></div><div class="w-full md:w-56 shrink-0 max-h- overflow-y-auto bg-slate-800 rounded p-2" id="hkLegend"></div></div></div>
 <div class="card"><div class="flex justify-between items-center mb-2"><h2 class="font-bold text-lg">外網趨勢圖 - Y 0-20 - 18 關鍵字</h2><div><button onclick="toggleAll('sg', true)" class="px-2 py-1 bg-slate-700 rounded text-xs">顯示全部</button> <button onclick="toggleAll('sg', false)" class="px-2 py-1 bg-slate-700 rounded text-xs">隱藏全部</button></div></div><div class="flex flex-col md:flex-row gap-4"><div class="flex-1"><canvas id="sgChart" height="400"></canvas></div><div class="w-full md:w-56 shrink-0 max-h- overflow-y-auto bg-slate-800 rounded p-2" id="sgLegend"></div></div></div>
-<div class="card"><h2 class="font-bold mb-2">最新一日 2026-12-09 詳情</h2><div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm"><div><h3 class="font-bold text-yellow-400">HK</h3><div id="hkTable"></div></div><div><h3 class="font-bold text-blue-400">SG</h3><div id="sgTable"></div></div></div></div>
+<div class="card"><h2 class="font-bold mb-2">最新一日 2026-12-10 詳情</h2><div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm"><div><h3 class="font-bold text-yellow-400">HK</h3><div id="hkTable"></div></div><div><h3 class="font-bold text-blue-400">SG</h3><div id="sgTable"></div></div></div></div>
 <details class="card"><summary>原始 rank_android.json (30日)</summary><pre class="text-xs overflow-auto">[
-  {
-    "date": "2026-11-10",
-    "HK": {
-      "六合彩統計": 0,
-      "六合彩 統計": 0,
-      "Mark 6 Stats": 1,
-      "Mark Six Stats": 2,
-      "六合彩分析": 7,
-      "六合彩 分析": 8,
-      "Mark 6": 11,
-      "Mark Six": 13,
-      "Mark 6 Results": 14,
-      "Mark Six Results": 22,
-      "六合彩開獎": 27,
-      "六合彩 App": 27
-    },
-    "SG": {
-      "六合彩統計": 1,
-      "六合彩 統計": 1,
-      "Mark 6 Stats": 1,
-      "Mark Six Stats": 2,
-      "六合彩分析": 3,
-      "六合彩 分析": 3,
-      "六合彩數據": 11,
-      "六合彩 數據": 11,
-      "六合彩 結果": 14,
-      "Mark 6 Results": 16,
-      "六合彩結果": 19
-    }
-  },
   {
     "date": "2026-11-11",
     "HK": {
@@ -970,14 +940,47 @@
       "六合彩 走勢": 12,
       "六合彩": 25
     }
+  },
+  {
+    "date": "2026-12-10",
+    "HK": {
+      "六合彩 統計": 1,
+      "Mark 6 Stats": 1,
+      "Mark Six Stats": 1,
+      "六合彩統計": 2,
+      "六合彩分析": 7,
+      "六合彩 分析": 7,
+      "Mark 6": 13,
+      "Mark Six": 14,
+      "六合彩數據": 20,
+      "六合彩 數據": 22
+    },
+    "SG": {
+      "六合彩 統計": 1,
+      "Mark 6 Stats": 1,
+      "Mark Six Stats": 1,
+      "六合彩統計": 2,
+      "六合彩分析": 4,
+      "六合彩 分析": 5,
+      "Mark 6 Results": 8,
+      "六合彩結果": 11,
+      "六合彩 結果": 11,
+      "六合彩數據": 14,
+      "六合彩 數據": 14,
+      "六合彩 App": 16,
+      "六合彩走勢": 17,
+      "六合彩 走勢": 17,
+      "六合彩 開獎": 21,
+      "六合彩": 25
+    }
   }
 ]</pre></details>
 </div>
 <script>
-const dates = ["11/10", "11/11", "11/12", "11/13", "11/14", "11/15", "11/16", "11/17", "11/18", "11/19", "11/20", "11/21", "11/22", "11/23", "11/24", "11/25", "11/26", "11/27", "11/28", "11/29", "11/30", "12/01", "12/02", "12/03", "12/04", "12/05", "12/06", "12/07", "12/08", "12/09"];
-const hkDatasetsRaw = [{"kw": "Mark 6", "data": [11, 10, 11, 13, 12, 13, 10, 12, 10, 10, 10, 10, 10, 10, 10, 12, 13, 10, 10, 10, 10, 13, 13, 13, 12, 10, 11, 10, 12, 12], "color": "#facc15"}, {"kw": "Mark 6 Results", "data": [14, 13, 13, 14, 11, 11, 9, 9, 9, 9, 9, 9, 8, 8, 6, 7, 10, 9, 9, 10, 9, 13, 12, 14, 11, 9, 9, 9, 9, null], "color": "#38bdf8"}, {"kw": "Mark 6 Stats", "data": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1], "color": "#f87171"}, {"kw": "Mark Six", "data": [13, 13, 13, 15, 15, 15, 14, 14, 18, 17, 14, 14, 14, 14, 29, 30, 14, 16, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14], "color": "#34d399"}, {"kw": "Mark Six Results", "data": [22, 25, 24, 26, 18, null, 12, 16, 14, 14, 12, 12, null, null, 7, null, null, null, 12, null, 8, 14, 15, null, null, null, 13, 13, 14, 13], "color": "#a78bfa"}, {"kw": "Mark Six Stats", "data": [2, 2, 2, 1, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2], "color": "#fb7185"}, {"kw": "六合彩 App", "data": [27, 26, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 28, null, null, null, null, null, null], "color": "#fbbf24"}, {"kw": "六合彩 分析", "data": [8, 8, 9, 13, 11, 11, 16, null, null, null, null, null, 15, 15, 18, 22, null, null, 9, 9, 8, 12, 11, 9, 10, 9, 9, 9, 9, 7], "color": "#22d3ee"}, {"kw": "六合彩 數據", "data": [null, null, 16, 19, 19, 19, 23, null, null, null, null, null, null, null, 9, null, 14, null, null, 19, 19, 23, 24, 16, 17, null, null, null, 15, 18], "color": "#c084fc"}, {"kw": "六合彩 結果", "data": [null, null, 19, null, null, null, 18, null, null, null, null, null, null, null, null, null, null, null, null, 18, 19, 26, 19, 22, 23, 24, 23, null, null, null], "color": "#4ade80"}, {"kw": "六合彩 統計", "data": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 4, 4, 2, 2, 1, 1, 3, 2, 2, 2, 1, 1, 1, 2, 2], "color": "#f97316"}, {"kw": "六合彩 走勢", "data": [null, null, null, 23, 22, 22, null, 29, 29, 29, null, null, null, null, 9, null, null, null, null, 17, null, null, null, 21, 21, null, null, 19, null, null], "color": "#60a5fa"}, {"kw": "六合彩 開獎", "data": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 28, null, null, null, null, 29, 29, null, null], "color": "#e879f9"}, {"kw": "六合彩分析", "data": [7, 7, 8, 11, 10, 11, 13, 16, 17, 12, 15, 16, 14, 14, 21, 23, null, 16, 9, 9, 9, 12, 11, 11, 10, 9, 9, 9, 9, 8], "color": "#a3e635"}, {"kw": "六合彩數據", "data": [null, null, 16, 20, 19, 19, 24, null, null, null, null, null, null, null, null, null, null, null, null, 19, 13, 22, 23, null, 16, null, 24, 24, 15, 18], "color": "#f43f5e"}, {"kw": "六合彩結果", "data": [null, null, 23, null, 22, 23, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 19, 21, 22, 25, null, 19, null, null], "color": "#06b6d4"}, {"kw": "六合彩統計", "data": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 4, 3, 2, 2, 2, 3, 3, 2, 3, 2, 2, 2, 2, 2], "color": "#8b5cf6"}, {"kw": "六合彩走勢", "data": [null, null, null, 21, 19, 20, null, 29, 29, 29, null, null, null, null, null, null, null, null, null, 17, null, null, null, null, null, null, null, null, 17, null], "color": "#10b981"}, {"kw": "六合彩開獎", "data": [27, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 29, null], "color": "#eab308"}];
-const sgDatasetsRaw = [{"kw": "Mark 6 Results", "data": [16, null, 15, 16, 7, 7, 5, 4, 4, 4, 3, 3, 3, 3, 3, 4, 13, 8, 3, 5, 4, 14, 14, 14, 13, 8, 7, 7, 5, 7], "color": "#facc15"}, {"kw": "Mark 6 Stats", "data": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "color": "#38bdf8"}, {"kw": "Mark Six", "data": [null, null, null, null, null, null, null, null, null, null, null, null, null, 28, null, null, null, null, 13, 16, 13, 23, 16, 16, 16, 17, 17, 17, 16, null], "color": "#f87171"}, {"kw": "Mark Six Results", "data": [null, 34, 35, null, 20, 22, 20, 13, 13, 13, 8, 8, 7, 7, 6, 8, null, null, null, null, 12, 17, 17, null, null, 11, 12, 11, 16, null], "color": "#34d399"}, {"kw": "Mark Six Stats", "data": [2, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1], "color": "#a78bfa"}, {"kw": "六合彩", "data": [null, null, null, 16, 15, 15, 15, 26, 26, 23, 21, 22, 21, 22, 29, 29, null, 25, 20, 23, 22, 24, 23, 18, 23, null, null, null, 24, 25], "color": "#fb7185"}, {"kw": "六合彩 App", "data": [null, null, null, 15, 15, 15, 15, 26, 28, 26, null, null, null, null, 29, null, null, null, null, 28, 27, 25, 24, null, 25, null, null, null, null, null], "color": "#fbbf24"}, {"kw": "六合彩 分析", "data": [3, 3, 3, 4, 4, 4, 4, 8, 9, 7, 4, 7, 7, 7, 9, 12, 11, 11, 5, 5, 5, 8, 6, 6, 5, 5, 7, 7, 7, 5], "color": "#22d3ee"}, {"kw": "六合彩 數據", "data": [11, 10, 8, 11, 9, 10, 12, 15, 15, 15, null, null, null, 3, 6, 9, 12, null, null, 18, null, null, null, 13, null, 18, 16, 14, 9, 9], "color": "#c084fc"}, {"kw": "六合彩 結果", "data": [14, 10, 11, 12, null, 10, 12, null, null, 13, null, null, 13, 12, 18, 18, 21, 17, 9, 9, 11, 17, 11, 12, 12, 17, 13, 11, 10, 11], "color": "#4ade80"}, {"kw": "六合彩 統計", "data": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "color": "#f97316"}, {"kw": "六合彩 走勢", "data": [null, null, 9, 13, 16, 16, 16, null, null, null, null, null, 8, null, 8, null, null, null, null, 13, null, null, null, 15, 18, 15, 13, 12, 13, 12], "color": "#60a5fa"}, {"kw": "六合彩 開獎", "data": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 21, null], "color": "#e879f9"}, {"kw": "六合彩分析", "data": [3, 3, 3, 4, 4, 4, 4, 6, 6, 6, 6, 7, 7, 6, 11, 11, 11, 9, 5, 5, 5, 7, 6, 6, 7, 7, 5, 5, 5, 4], "color": "#a3e635"}, {"kw": "六合彩數據", "data": [11, 9, 9, 11, 11, 11, 11, 15, null, null, null, null, null, null, 7, 12, 12, null, null, 15, 14, null, null, 12, null, null, 16, 14, 9, 9], "color": "#f43f5e"}, {"kw": "六合彩結果", "data": [19, 20, 17, null, null, 16, 15, null, null, 13, 15, 17, 15, 18, 21, 20, null, 23, 10, 13, null, 15, 11, 11, 14, null, 14, 10, 9, 11], "color": "#06b6d4"}, {"kw": "六合彩統計", "data": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2], "color": "#8b5cf6"}, {"kw": "六合彩走勢", "data": [null, null, null, 14, 16, 16, 20, null, null, null, null, null, null, null, 8, null, null, null, 9, 11, null, null, null, 14, null, 14, 12, 12, 10, 11], "color": "#10b981"}];
-const latest = {"date": "2026-12-09", "HK": {"Mark 6 Stats": 1, "六合彩統計": 2, "六合彩 統計": 2, "Mark Six Stats": 2, "六合彩 分析": 7, "六合彩分析": 8, "Mark 6": 12, "Mark Six Results": 13, "Mark Six": 14, "六合彩數據": 18, "六合彩 數據": 18}, "SG": {"六合彩 統計": 1, "Mark 6 Stats": 1, "Mark Six Stats": 1, "六合彩統計": 2, "六合彩分析": 4, "六合彩 分析": 5, "Mark 6 Results": 7, "六合彩數據": 9, "六合彩 數據": 9, "六合彩結果": 11, "六合彩 結果": 11, "六合彩走勢": 11, "六合彩 走勢": 12, "六合彩": 25}};
+const dates = ["11/11", "11/12", "11/13", "11/14", "11/15", "11/16", "11/17", "11/18", "11/19", "11/20", "11/21", "11/22", "11/23", "11/24", "11/25", "11/26", "11/27", "11/28", "11/29", "11/30", "12/01", "12/02", "12/03", "12/04", "12/05", "12/06", "12/07", "12/08", "12/09", "12/10"];
+const hkDatasetsRaw = [{"kw": "Mark 6", "data": [10, 11, 13, 12, 13, 10, 12, 10, 10, 10, 10, 10, 10, 10, 12, 13, 10, 10, 10, 10, 13, 13, 13, 12, 10, 11, 10, 12, 12, 13], "color": "#facc15"}, {"kw": "Mark 6 Results", "data": [13, 13, 14, 11, 11, 9, 9, 9, 9, 9, 9, 8, 8, 6, 7, 10, 9, 9, 10, 9, 13, 12, 14, 11, 9, 9, 9, 9, null, null], "color": "#38bdf8"}, {"kw": "Mark 6 Stats", "data": [1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "color": "#f87171"}, {"kw": "Mark Six", "data": [13, 13, 15, 15, 15, 14, 14, 18, 17, 14, 14, 14, 14, 29, 30, 14, 16, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14], "color": "#34d399"}, {"kw": "Mark Six Results", "data": [25, 24, 26, 18, null, 12, 16, 14, 14, 12, 12, null, null, 7, null, null, null, 12, null, 8, 14, 15, null, null, null, 13, 13, 14, 13, null], "color": "#a78bfa"}, {"kw": "Mark Six Stats", "data": [2, 2, 1, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 1], "color": "#fb7185"}, {"kw": "六合彩 App", "data": [26, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 28, null, null, null, null, null, null, null], "color": "#fbbf24"}, {"kw": "六合彩 分析", "data": [8, 9, 13, 11, 11, 16, null, null, null, null, null, 15, 15, 18, 22, null, null, 9, 9, 8, 12, 11, 9, 10, 9, 9, 9, 9, 7, 7], "color": "#22d3ee"}, {"kw": "六合彩 數據", "data": [null, 16, 19, 19, 19, 23, null, null, null, null, null, null, null, 9, null, 14, null, null, 19, 19, 23, 24, 16, 17, null, null, null, 15, 18, 22], "color": "#c084fc"}, {"kw": "六合彩 結果", "data": [null, 19, null, null, null, 18, null, null, null, null, null, null, null, null, null, null, null, null, 18, 19, 26, 19, 22, 23, 24, 23, null, null, null, null], "color": "#4ade80"}, {"kw": "六合彩 統計", "data": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 4, 4, 2, 2, 1, 1, 3, 2, 2, 2, 1, 1, 1, 2, 2, 1], "color": "#f97316"}, {"kw": "六合彩 走勢", "data": [null, null, 23, 22, 22, null, 29, 29, 29, null, null, null, null, 9, null, null, null, null, 17, null, null, null, 21, 21, null, null, 19, null, null, null], "color": "#60a5fa"}, {"kw": "六合彩 開獎", "data": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 28, null, null, null, null, 29, 29, null, null, null], "color": "#e879f9"}, {"kw": "六合彩分析", "data": [7, 8, 11, 10, 11, 13, 16, 17, 12, 15, 16, 14, 14, 21, 23, null, 16, 9, 9, 9, 12, 11, 11, 10, 9, 9, 9, 9, 8, 7], "color": "#a3e635"}, {"kw": "六合彩數據", "data": [null, 16, 20, 19, 19, 24, null, null, null, null, null, null, null, null, null, null, null, null, 19, 13, 22, 23, null, 16, null, 24, 24, 15, 18, 20], "color": "#f43f5e"}, {"kw": "六合彩結果", "data": [null, 23, null, 22, 23, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 19, 21, 22, 25, null, 19, null, null, null], "color": "#06b6d4"}, {"kw": "六合彩統計", "data": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 4, 3, 2, 2, 2, 3, 3, 2, 3, 2, 2, 2, 2, 2, 2], "color": "#8b5cf6"}, {"kw": "六合彩走勢", "data": [null, null, 21, 19, 20, null, 29, 29, 29, null, null, null, null, null, null, null, null, null, 17, null, null, null, null, null, null, null, null, 17, null, null], "color": "#10b981"}, {"kw": "六合彩開獎", "data": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 29, null, null], "color": "#eab308"}];
+const sgDatasetsRaw = [{"kw": "Mark 6 Results", "data": [null, 15, 16, 7, 7, 5, 4, 4, 4, 3, 3, 3, 3, 3, 4, 13, 8, 3, 5, 4, 14, 14, 14, 13, 8, 7, 7, 5, 7, 8], "color": "#facc15"}, {"kw": "Mark 6 Stats", "data": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "color": "#38bdf8"}, {"kw": "Mark Six", "data": [null, null, null, null, null, null, null, null, null, null, null, null, 28, null, null, null, null, 13, 16, 13, 23, 16, 16, 16, 17, 17, 17, 16, null, null], "color": "#f87171"}, {"kw": "Mark Six Results", "data": [34, 35, null, 20, 22, 20, 13, 13, 13, 8, 8, 7, 7, 6, 8, null, null, null, null, 12, 17, 17, null, null, 11, 12, 11, 16, null, null], "color": "#34d399"}, {"kw": "Mark Six Stats", "data": [1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1, 1], "color": "#a78bfa"}, {"kw": "六合彩", "data": [null, null, 16, 15, 15, 15, 26, 26, 23, 21, 22, 21, 22, 29, 29, null, 25, 20, 23, 22, 24, 23, 18, 23, null, null, null, 24, 25, 25], "color": "#fb7185"}, {"kw": "六合彩 App", "data": [null, null, 15, 15, 15, 15, 26, 28, 26, null, null, null, null, 29, null, null, null, null, 28, 27, 25, 24, null, 25, null, null, null, null, null, 16], "color": "#fbbf24"}, {"kw": "六合彩 分析", "data": [3, 3, 4, 4, 4, 4, 8, 9, 7, 4, 7, 7, 7, 9, 12, 11, 11, 5, 5, 5, 8, 6, 6, 5, 5, 7, 7, 7, 5, 5], "color": "#22d3ee"}, {"kw": "六合彩 數據", "data": [10, 8, 11, 9, 10, 12, 15, 15, 15, null, null, null, 3, 6, 9, 12, null, null, 18, null, null, null, 13, null, 18, 16, 14, 9, 9, 14], "color": "#c084fc"}, {"kw": "六合彩 結果", "data": [10, 11, 12, null, 10, 12, null, null, 13, null, null, 13, 12, 18, 18, 21, 17, 9, 9, 11, 17, 11, 12, 12, 17, 13, 11, 10, 11, 11], "color": "#4ade80"}, {"kw": "六合彩 統計", "data": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "color": "#f97316"}, {"kw": "六合彩 走勢", "data": [null, 9, 13, 16, 16, 16, null, null, null, null, null, 8, null, 8, null, null, null, null, 13, null, null, null, 15, 18, 15, 13, 12, 13, 12, 17], "color": "#60a5fa"}, {"kw": "六合彩 開獎", "data": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 21, null, 21], "color": "#e879f9"}, {"kw": "六合彩分析", "data": [3, 3, 4, 4, 4, 4, 6, 6, 6, 6, 7, 7, 6, 11, 11, 11, 9, 5, 5, 5, 7, 6, 6, 7, 7, 5, 5, 5, 4, 4], "color": "#a3e635"}, {"kw": "六合彩數據", "data": [9, 9, 11, 11, 11, 11, 15, null, null, null, null, null, null, 7, 12, 12, null, null, 15, 14, null, null, 12, null, null, 16, 14, 9, 9, 14], "color": "#f43f5e"}, {"kw": "六合彩結果", "data": [20, 17, null, null, 16, 15, null, null, 13, 15, 17, 15, 18, 21, 20, null, 23, 10, 13, null, 15, 11, 11, 14, null, 14, 10, 9, 11, 11], "color": "#06b6d4"}, {"kw": "六合彩統計", "data": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2], "color": "#8b5cf6"}, {"kw": "六合彩走勢", "data": [null, null, 14, 16, 16, 20, null, null, null, null, null, null, null, 8, null, null, null, 9, 11, null, null, null, 14, null, 14, 12, 12, 10, 11, 17], "color": "#10b981"}];
+const latest = {"date": "2026-12-10", "HK": {"六合彩 統計": 1, "Mark 6 Stats": 1, "Mark Six Stats": 1, "六合彩統計": 2, "六合彩分析": 7, "六合彩 分析": 7, "Mark 6": 13, "Mark Six": 14, "六合彩數據": 20, "六合彩 數據": 22}, "SG": {"六合彩 統計": 1, "Mark 6 Stats": 1, "Mark Six Stats": 1, "六合彩統計": 2, "六合彩分析": 4, "六合彩 分析": 5, "Mark 6 Results": 8, "六合彩結果": 11, "六合彩 結果": 11, "六合彩數據": 14, "六合彩 數據": 14, "六合彩 App": 16, "六合彩走勢": 17, "六合彩 走勢": 17, "六合彩 開獎": 21, "六合彩": 25}};
 function makeDatasets(raw){
   return raw.map(d=>({
     label: d.kw, data: d.data, borderColor: d.color, backgroundColor: d.color,
