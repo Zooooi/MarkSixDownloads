@@ -951,11 +951,24 @@
     "HK": {
       "六合彩統計": 1,
       "六合彩 統計": 1,
-      "Mark 6 Stats": 2,
+      "Mark 6 Stats": 1,
       "Mark Six Stats": 3,
-      "Mark 6": 11,
-      "Mark Six Results": 16,
-      "六合彩 數據": 27
+      "Mark 6": 10,
+      "Mark Six Results": 17
+    },
+    "SG": {
+      "六合彩統計": 1,
+      "六合彩 統計": 1,
+      "Mark 6 Stats": 1,
+      "Mark Six Stats": 1,
+      "六合彩分析": 6,
+      "六合彩 分析": 6,
+      "Mark 6 Results": 6,
+      "六合彩 結果": 8,
+      "六合彩結果": 9,
+      "Mark Six Results": 13,
+      "六合彩走勢": 26,
+      "六合彩 走勢": 26
     }
   }
 ]
