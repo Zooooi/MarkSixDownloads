@@ -1,34 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "HK": {
-      "六合彩統計": 2,
-      "六合彩 統計": 2,
-      "Mark 6 Stats": 2,
-      "Mark Six Stats": 2,
-      "六合彩分析": 9,
-      "六合彩 分析": 9,
-      "Mark 6 Results": 9,
-      "Mark 6": 10,
-      "Mark Six Results": 12,
-      "Mark Six": 14
-    },
-    "SG": {
-      "六合彩 統計": 1,
-      "Mark 6 Stats": 1,
-      "Mark Six Stats": 1,
-      "六合彩統計": 2,
-      "Mark 6 Results": 3,
-      "六合彩分析": 5,
-      "六合彩 分析": 5,
-      "六合彩 結果": 9,
-      "六合彩走勢": 9,
-      "六合彩結果": 10,
-      "Mark Six": 13,
-      "六合彩": 20
-    }
-  },
-  {
     "date": "2026-11-29",
     "HK": {
       "六合彩 統計": 1,
@@ -967,6 +938,32 @@
       "六合彩 結果": 7,
       "Mark 6 Results": 11,
       "六合彩走勢": 21
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "HK": {
+      "六合彩統計": 1,
+      "六合彩 統計": 1,
+      "Mark 6 Stats": 1,
+      "Mark Six Stats": 4,
+      "Mark 6": 10,
+      "Mark 6 Results": 12,
+      "Mark Six Results": 16
+    },
+    "SG": {
+      "六合彩統計": 1,
+      "六合彩 統計": 1,
+      "Mark 6 Stats": 1,
+      "Mark Six Stats": 3,
+      "六合彩 分析": 6,
+      "六合彩分析": 7,
+      "六合彩 結果": 8,
+      "Mark 6 Results": 10,
+      "Mark Six": 11,
+      "Mark Six Results": 15,
+      "六合彩走勢": 23,
+      "六合彩 走勢": 24
     }
   }
 ]
